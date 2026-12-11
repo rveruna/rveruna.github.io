@@ -92,7 +92,7 @@ export const jobs: Job[] = [
     highlights: [
       'Built core app features in React Native, TypeScript and the Redux ecosystem',
       'Turned Figma wireframes and prototypes into components; used native iOS and Android APIs',
-      'Shipped production builds to the App Store and Google Play, including CI/CD setup',
+      'Worked on production mobile releases, including personally handling one App Store release with a senior developer available to support me',
     ],
     stack: ['React Native', 'TypeScript', 'Redux', 'Jest', 'Figma', 'CI/CD'],
     color: '#ff5a4e',
