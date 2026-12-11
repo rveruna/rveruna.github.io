@@ -200,13 +200,13 @@ export const projects: Project[] = [
   {
     id: 'accessible-rn-components',
     name: 'Accessible RN Components',
-    tagline: 'Accessibility, checked four ways',
+    tagline: 'Accessibility, checked five ways',
     description:
-      'A small React Native component library (Button, TextField, Toggle, Banner). Accessibility is checked by unit tests, contrast tests, an axe audit of every Storybook story, and a mutation check that the tests notice broken rules.',
+      'A React Native component library with eight components: Button, TextField, Toggle, Banner, Dialog, Slider, Tabs and RadioGroup. Accessibility is checked with unit tests, contrast tests, axe audits of Storybook, keyboard checks and mutation tests.',
     highlights: [
       'Every text and background colour pair in the tokens tested against WCAG AA',
-      'The browser audit caught three bugs the unit tests missed',
-      'Mutation check: 11 of 11 deliberately broken rules caught',
+      'Browser and keyboard checks caught bugs that unit tests missed',
+      'Mutation check: 27 of 27 deliberately broken rules caught',
     ],
     stack: ['React Native', 'TypeScript', 'Storybook', 'axe-core', 'Testing Library'],
     demoUrl: 'https://rveruna.github.io/accessible-rn-components/',
